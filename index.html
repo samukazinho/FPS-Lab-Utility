@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FPS Lab Utility</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080d16;
+    color: #eaf3ff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 22px 7%;
+    background: #101b2b;
+    border-bottom: 1px solid #193653;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #24cfff;
+}
+
+.logo span {
+    color: white;
+}
+
+nav a {
+    color: #a9bdd2;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    padding: 85px 7% 55px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #24cfff;
+}
+
+.hero p {
+    color: #9aadc3;
+    max-width: 620px;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+button, .download {
+    background: #087fff;
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .download:hover {
+    background: #24a5ff;
+}
+
+section {
+    padding: 35px 7%;
+}
+
+h2 {
+    margin-bottom: 22px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #111e30;
+    border: 1px solid #203b59;
+    border-radius: 13px;
+    padding: 23px;
+}
+
+.card h3 {
+    color: #24cfff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #9aadc3;
+    line-height: 1.6;
+}
+
+.status {
+    color: #48e3a0;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.download-area {
+    background: #111e30;
+    border: 1px solid #203b59;
+    padding: 28px;
+    border-radius: 14px;
+}
+
+.warning {
+    color: #ffda8a;
+    background: #302610;
+    border: 1px solid #72551f;
+    padding: 18px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #7189a5;
+    border-top: 1px solid #203b59;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FPS<span>LAB</span></div>
+
+    <nav>
+        <a href="#features">Recursos</a>
+        <a href="#utility">Download</a>
+        <a href="#about">Sobre</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>UNLOCK YOUR<br><span>PERFORMANCE.</span></h1>
+
+    <p>
+        Uma central de otimização para Windows 10 e 11.
+        Controle ajustes de sistema, energia, jogos,
+        memória e desempenho em um só lugar.
+    </p>
+
+    <a class="download" href="#utility">COMEÇAR AGORA</a>
+</div>
+
+<section id="features">
+    <h2>Ferramentas</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="status">● WINDOWS</div>
+            <h3>Windows Tweaks</h3>
+            <p>
+                Ajustes de desempenho, configurações
+                do sistema e inicialização.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="status">● GAMING</div>
+            <h3>Gaming Optimization</h3>
+            <p>
+                Configurações voltadas para jogos
+                e redução de processos desnecessários.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="status">● HARDWARE</div>
+            <h3>Hardware</h3>
+            <p>
+                Informações sobre CPU, GPU,
+                memória RAM e sistema.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="status">● MAINTENANCE</div>
+            <h3>System Cleanup</h3>
+            <p>
+                Limpeza de arquivos temporários
+                e manutenção do Windows.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="status">● POWER</div>
+            <h3>Power Management</h3>
+            <p>
+                Controle de planos de energia
+                e configurações de desempenho.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="status">● RESTORE</div>
+            <h3>Restore Center</h3>
+            <p>
+                Backups e restauração das
+                configurações modificadas.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="utility">
+    <h2>FPS Lab Utility</h2>
+
+    <div class="download-area">
+        <h3>Windows Utility 1.0</h3>
+
+        <p style="color:#9aadc3;margin:15px 0">
+            Programa PowerShell para aplicar
+            otimizações selecionadas no Windows.
+        </p>
+
+        <a class="download" href="FPSLAB-Utility.ps1" download>
+            DOWNLOAD DO UTILITÁRIO
+        </a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>Segurança</h2>
+
+    <div class="warning">
+        ⚠️ Os ajustes devem ser revisados antes da aplicação.
+        O FPS Lab não promete FPS fixo e não desativa
+        antivírus, firewall ou atualizações de segurança.
+        Sempre mantenha uma opção de restauração.
+    </div>
+</section>
+
+<footer>
+    FPS LAB © 2026 — PERFORMANCE WITHOUT LIMITS
+</footer>
+
+</body>
+</html>
