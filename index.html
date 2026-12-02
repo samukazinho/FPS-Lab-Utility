@@ -1,14 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d18">
-
-<title>FPS Lab | Gaming Performance</title>
-
-<meta name="description" content="FPS Lab - ferramentas, otimizações e utilitários para gamers.">
+<title>FPS Lab Utility</title>
 
 <style>
 * {
@@ -18,78 +13,55 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
     background: #080d18;
     color: white;
-    min-height: 100vh;
+    font-family: Arial, sans-serif;
 }
 
 header {
     padding: 25px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #1b2c42;
+    border-bottom: 1px solid #203650;
 }
 
 .logo {
-    font-size: 27px;
+    font-size: 28px;
     font-weight: 900;
     color: #00d9ff;
     letter-spacing: 2px;
-}
-
-.nav {
-    color: #a8b5c9;
-    font-size: 14px;
 }
 
 .hero {
     text-align: center;
-    padding: 100px 20px 85px;
-    background:
-        radial-gradient(ellipse at top, #123454 0%, #080d18 65%);
+    padding: 85px 20px;
+    background: radial-gradient(ellipse at top, #123454, #080d18 70%);
 }
 
-.tag {
-    display: inline-block;
-    color: #00d9ff;
-    border: 1px solid #087c9b;
-    padding: 8px 15px;
-    border-radius: 30px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-}
-
-h1 {
-    font-size: clamp(42px, 8vw, 76px);
-    font-weight: 900;
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
     margin-bottom: 20px;
 }
 
-h1 span {
+.hero h1 span {
     color: #00d9ff;
 }
 
 .hero p {
-    max-width: 620px;
-    margin: auto;
     color: #a8b5c9;
+    max-width: 600px;
+    margin: auto;
     line-height: 1.7;
-    font-size: 16px;
 }
 
 section {
-    padding: 55px 8%;
+    padding: 45px 8%;
 }
 
-.section-title {
-    font-size: 27px;
-    margin-bottom: 30px;
+.title {
+    font-size: 28px;
+    margin-bottom: 25px;
 }
 
-.section-title span {
+.title span {
     color: #00d9ff;
 }
 
@@ -103,14 +75,13 @@ section {
     background: #111c2d;
     border: 1px solid #203650;
     padding: 25px;
-    border-radius: 14px;
-    transition: .25s;
+    border-radius: 12px;
+    transition: .2s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    border-color: #00cfff;
-    box-shadow: 0 8px 30px #00bfff15;
+    border-color: #00d9ff;
+    transform: translateY(-4px);
 }
 
 .card h3 {
@@ -124,36 +95,36 @@ section {
     font-size: 14px;
 }
 
-.utility {
-    margin: 35px 8% 70px;
-    padding: 40px;
+.download-section {
+    margin: 35px 8% 65px;
+    padding: 40px 25px;
     background: linear-gradient(135deg, #102b43, #111c2d);
     border: 1px solid #087c9b;
-    border-radius: 18px;
+    border-radius: 16px;
     text-align: center;
 }
 
-.utility h2 {
+.download-section h2 {
     font-size: 32px;
     margin-bottom: 15px;
 }
 
-.utility h2 span {
+.download-section h2 span {
     color: #00d9ff;
 }
 
-.utility p {
+.download-section p {
     color: #b4c4d7;
     line-height: 1.7;
-    margin-bottom: 25px;
+    margin-bottom: 22px;
 }
 
 .download {
     display: inline-block;
-    padding: 16px 30px;
+    padding: 16px 28px;
     background: #00c9f2;
     color: #04111c;
-    font-weight: 900;
+    font-weight: bold;
     text-decoration: none;
     border-radius: 8px;
     transition: .2s;
@@ -161,37 +132,52 @@ section {
 
 .download:hover {
     background: #6beaff;
-    transform: scale(1.04);
+    transform: scale(1.03);
 }
 
-.small {
+.instructions {
+    max-width: 550px;
+    margin: 30px auto 0;
+    padding: 22px;
+    text-align: left;
+    background: #080d18;
+    border: 1px solid #203650;
+    border-radius: 10px;
+}
+
+.instructions h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.instructions ol {
+    padding-left: 22px;
+    color: #c4d1df;
+    line-height: 2;
+}
+
+.instructions p {
     font-size: 12px;
     color: #8294aa;
-    margin-top: 18px;
+    margin: 15px 0 0;
+}
+
+.warning {
+    color: #ffbf69 !important;
+    font-size: 13px;
+    margin-top: 15px;
 }
 
 footer {
     text-align: center;
-    padding: 30px 15px;
-    border-top: 1px solid #1b2c42;
+    padding: 28px;
+    border-top: 1px solid #203650;
     color: #8294aa;
     font-size: 13px;
 }
 
 @media(max-width: 600px) {
-    header {
-        padding: 20px;
-    }
-
-    .nav {
-        display: none;
-    }
-
-    .hero {
-        padding: 75px 20px;
-    }
-
-    .utility {
+    .download-section {
         margin: 20px;
         padding: 30px 18px;
     }
@@ -203,80 +189,93 @@ footer {
 
 <header>
     <div class="logo">FPS LAB</div>
-    <div class="nav">GAMING PERFORMANCE CENTER</div>
 </header>
 
 <main>
 
 <div class="hero">
-    <div class="tag">GAMING PERFORMANCE CENTER</div>
-
-    <h1>UNLOCK YOUR <span>FPS.</span></h1>
-
+    <h1>FPS LAB <span>UTILITY</span></h1>
     <p>
-        Bem-vindo ao FPS Lab. Um espaço dedicado a ferramentas,
-        otimizações e experiências para melhorar sua jogatina.
+        Seu centro de otimização do Windows.
+        Ferramentas para desempenho, jogos, limpeza
+        e gerenciamento do sistema em um só lugar.
     </p>
 </div>
 
 <section>
-    <h2 class="section-title">NOSSO <span>LABORATÓRIO</span></h2>
+    <h2 class="title">RECURSOS DO <span>UTILITY</span></h2>
 
     <div class="grid">
 
         <div class="card">
             <h3>Windows Tweaks</h3>
-            <p>Ajustes e configurações para melhorar a experiência no Windows.</p>
+            <p>Ajustes de configuração para o Windows.</p>
         </div>
 
         <div class="card">
             <h3>Gaming Optimization</h3>
-            <p>Ferramentas e ajustes voltados para jogos e desempenho.</p>
+            <p>Configurações voltadas para melhorar a experiência nos jogos.</p>
         </div>
 
         <div class="card">
             <h3>Hardware</h3>
-            <p>Informações e recursos para conhecer melhor seu computador.</p>
+            <p>Informações sobre CPU, GPU e memória RAM.</p>
         </div>
 
         <div class="card">
             <h3>System Cleanup</h3>
-            <p>Recursos para ajudar a organizar e limpar arquivos temporários.</p>
+            <p>Limpeza de arquivos temporários do sistema.</p>
         </div>
 
         <div class="card">
             <h3>Power Management</h3>
-            <p>Configurações de energia e gerenciamento do sistema.</p>
+            <p>Gerenciamento dos planos de energia disponíveis.</p>
         </div>
 
         <div class="card">
             <h3>Restore Center</h3>
-            <p>Recursos de backup e restauração das configurações.</p>
+            <p>Backup e restauração de configurações.</p>
         </div>
 
     </div>
 </section>
 
-<div class="utility">
+<div class="download-section">
 
-    <div class="tag">FPS LAB OFFICIAL TOOL</div>
-
-    <h2>FPS LAB <span>UTILITY</span></h2>
+    <h2>DOWNLOAD <span>FPS LAB UTILITY</span></h2>
 
     <p>
-        Nosso utilitário para Windows reúne ferramentas de
-        otimização, limpeza e gerenciamento de desempenho
-        em uma interface simples.
+        Baixe nosso utilitário para Windows
+        e tenha acesso às ferramentas do FPS Lab.
     </p>
 
     <a class="download"
-       href="./FPSLAB-Utility.exe"
+       href="./FPSLAB-Utility.ps1"
        download>
-       DOWNLOAD FPS LAB UTILITY
+       DOWNLOAD DO UTILITÁRIO
     </a>
 
-    <div class="small">
-        Windows 10 / Windows 11 · Executável portátil
+    <div class="instructions">
+
+        <h3>Como executar o Utility</h3>
+
+        <ol>
+            <li>Baixe o arquivo FPSLAB-Utility.ps1.</li>
+            <li>Abra a pasta Downloads.</li>
+            <li>Clique com o botão direito no arquivo.</li>
+            <li>Selecione "Executar com PowerShell".</li>
+            <li>Autorize a solicitação de administrador do Windows.</li>
+        </ol>
+
+        <p>
+            Requer Windows 10 ou Windows 11 com PowerShell.
+        </p>
+
+        <p class="warning">
+            Execute apenas se tiver confiança na origem do arquivo.
+            O Windows poderá exibir avisos de segurança.
+        </p>
+
     </div>
 
 </div>
@@ -284,7 +283,7 @@ footer {
 </main>
 
 <footer>
-    FPS LAB © 2026 — GAMING PERFORMANCE CENTER
+    FPS LAB © 2026 — GAMING PERFORMANCE
     <br><br>
     Desenvolvido para gamers.
 </footer>
